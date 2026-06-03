@@ -1,0 +1,13 @@
+{
+  "name": "Windows 11 Persistent Environment",
+  "dockerComposeFile": "docker-compose.yml",
+  "service": "windows",
+  "forwardPorts": [3389],
+  "portsAttributes": {
+    "3389": {
+      "label": "Fast Windows RDP",
+      "onAutoForward": "notify",
+      "protocol": "https"
+    }
+  }
+}
